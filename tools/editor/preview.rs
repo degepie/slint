@@ -424,7 +424,6 @@ impl PreviewState {
                     undo_redo::update_controls(state);
                 });
                 undo_redo::finish_edit();
-                inline_text_edit::release_for_retry();
             },
         );
     }
